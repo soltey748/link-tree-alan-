@@ -1,0 +1,1055 @@
+.android-compact-1,
+.android-compact-1 * {
+  box-sizing: border-box;
+}
+.android-compact-1 {
+  background: #a68df5;
+  height: 1092px;
+  position: relative;
+  overflow: hidden;
+}
+.heading-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 322px;
+  position: absolute;
+  left: 22px;
+  top: 38px;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.alan {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Syne-ExtraBold", sans-serif;
+  font-size: 45.08000183105469px;
+  line-height: 44.18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: relative;
+}
+.nath-p {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Syne-ExtraBold", sans-serif;
+  font-size: 45.08000183105469px;
+  line-height: 44.18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: relative;
+}
+.image-alan-nath-p {
+  background: linear-gradient(to left, #8fd3f4, #8fd3f4);
+  border-radius: 52px;
+  border-style: solid;
+  border-color: #0c0b10;
+  border-width: 2.4px;
+  width: 83px;
+  height: 83px;
+  position: absolute;
+  left: 313px;
+  top: 38px;
+  box-shadow: 5px 5px 0px 0px rgba(12, 11, 16, 1);
+  overflow: hidden;
+  object-fit: cover;
+}
+.vector {
+  width: 36px;
+  height: 25px;
+  position: absolute;
+  left: 308px;
+  top: 99px;
+  overflow: visible;
+}
+.group {
+  width: 8.25%;
+  height: 2.96%;
+  position: absolute;
+  right: 0%;
+  left: 91.75%;
+  bottom: 93.93%;
+  top: 3.11%;
+  overflow: visible;
+}
+.rectangle-5 {
+  background: #afff5a;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 108px;
+  height: 29px;
+  position: absolute;
+  left: 22px;
+  top: 176px;
+}
+.rectangle-6 {
+  background: #afff5a;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 108px;
+  height: 29px;
+  position: absolute;
+  left: 144px;
+  top: 176px;
+}
+.lets-design {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 14px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 45px;
+  top: 182px;
+}
+.ellipse-6 {
+  background: #00ff11;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px;
+  width: 11px;
+  height: 11px;
+  position: absolute;
+  left: 30px;
+  top: 185px;
+}
+.graphic-designer-and-visual-creator-from-kozhikode-kerala {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 14px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 22px;
+  top: 140px;
+  width: 384px;
+}
+.freelancer {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 14px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 164px;
+  top: 181px;
+}
+.portfolio-link {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-1 {
+  border-radius: 0px;
+  width: 375.55px;
+  height: 96.92px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 222.27px;
+  overflow: visible;
+}
+.rectangle-2 {
+  border-radius: 0px;
+  width: 375.55px;
+  height: 96.92px;
+  position: absolute;
+  left: calc(50% - 191px);
+  top: 217px;
+  overflow: visible;
+}
+.view-my-portfolio {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-ExtraBold", sans-serif;
+  font-size: 16px;
+  line-height: 44.18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: absolute;
+  left: calc(50% - 106px);
+  top: 222px;
+  width: 234px;
+  height: 27px;
+}
+.icon-1-port {
+  width: 45.43px;
+  height: 45.43px;
+  position: static;
+}
+.ellipse-1 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 45.43px;
+  height: 45.43px;
+  position: absolute;
+  left: calc(50% - 169.19px);
+  top: 242.44px;
+}
+.ellipse-2 {
+  background: #000000;
+  border-radius: 50%;
+  width: 7.28px;
+  height: 7.28px;
+  position: absolute;
+  left: calc(50% - 149.08px);
+  top: 249.38px;
+}
+.posters-social-media-creatives-photo-manipulation {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 11px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 257px;
+  width: 209px;
+  height: 42px;
+}
+.ellipse-3 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 45.43px;
+  height: 45.43px;
+  position: absolute;
+  left: calc(50% - -119.13px);
+  top: 242.74px;
+}
+.project-link {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-12 {
+  border-radius: 0px;
+  width: 375.55px;
+  height: 76.82px;
+  position: absolute;
+  left: calc(50% - 186.55px);
+  top: 340.18px;
+  overflow: visible;
+}
+.rectangle-22 {
+  border-radius: 0px;
+  width: 375.55px;
+  height: 76.82px;
+  position: absolute;
+  left: calc(50% - 190px);
+  top: 336px;
+  overflow: visible;
+}
+.view-my-project {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-ExtraBold", sans-serif;
+  font-size: 16px;
+  line-height: 44.18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: absolute;
+  left: calc(50% - 104px);
+  top: 337px;
+  width: 234px;
+  height: 21.4px;
+}
+.posters-social-media-creatives-photo-manipulation2 {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 11px;
+  line-height: 14px;
+  font-weight: 700;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 373px;
+  width: 209px;
+  height: 33.29px;
+}
+.ellipse-32 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 37px;
+  height: 37px;
+  position: absolute;
+  left: calc(50% - -134px);
+  top: 355px;
+}
+.ellipse-62 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 39px;
+  height: 39px;
+  position: absolute;
+  left: 31px;
+  top: 354px;
+}
+.vector2 {
+  width: 4.13%;
+  height: 1.47%;
+  position: absolute;
+  right: 85.68%;
+  left: 10.19%;
+  bottom: 65.11%;
+  top: 33.42%;
+  overflow: visible;
+}
+.vector3 {
+  width: 4.13%;
+  height: 0.73%;
+  position: absolute;
+  right: 85.68%;
+  left: 10.19%;
+  bottom: 65.38%;
+  top: 33.88%;
+  overflow: visible;
+}
+.vector4 {
+  width: 0.73%;
+  height: 0.18%;
+  position: absolute;
+  right: 88.11%;
+  left: 11.17%;
+  bottom: 66.03%;
+  top: 33.79%;
+  overflow: visible;
+}
+.insta {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-10 {
+  background: #000000;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 177px;
+  height: 135px;
+  position: absolute;
+  left: 29px;
+  top: 436px;
+}
+.rectangle-11 {
+  background: #95ff58;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 177px;
+  height: 135px;
+  position: absolute;
+  left: 23px;
+  top: 430px;
+}
+.rectangle-102 {
+  background: #ffc34b;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #d13939;
+  border-width: 3px;
+  width: 177px;
+  height: 135px;
+  position: absolute;
+  left: -503.36px;
+  top: 369.77px;
+}
+.ellipse-7 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 41px;
+  height: 41px;
+  position: absolute;
+  left: 35px;
+  top: 447px;
+}
+.icon {
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  left: 45px;
+  top: 457px;
+  overflow: visible;
+}
+.instagram {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 20px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 35px;
+  top: 507px;
+  width: 119px;
+  height: 19px;
+}
+.whatsapp {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-9 {
+  background: #000000;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 177px;
+  height: 135px;
+  position: absolute;
+  left: 218px;
+  top: 436px;
+}
+.rectangle-7 {
+  background: #95ff58;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 177px;
+  height: 135px;
+  position: absolute;
+  left: 212px;
+  top: 430px;
+}
+.ellipse-8 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 41px;
+  height: 41px;
+  position: absolute;
+  left: 231px;
+  top: 447px;
+}
+.group-3 {
+  width: 4.85%;
+  height: 1.83%;
+  position: absolute;
+  right: 36.41%;
+  left: 58.74%;
+  bottom: 56.23%;
+  top: 41.94%;
+  overflow: visible;
+}
+.whatsapp2 {
+  color: #000000;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 20px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 231px;
+  top: 509px;
+  width: 119px;
+  height: 19px;
+}
+.lets-talk-about-work {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 11px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 233px;
+  top: 531px;
+}
+.soltey-san {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 11px;
+  line-height: 18.23px;
+  font-weight: 700;
+  position: absolute;
+  left: 35px;
+  top: 528px;
+}
+.ellipse-72 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 37px;
+  height: 37px;
+  position: absolute;
+  left: calc(50% - -130px);
+  top: 448px;
+}
+.ellipse-9 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 37px;
+  height: 37px;
+  position: absolute;
+  left: calc(50% - -130px);
+  top: 448px;
+}
+.ellipse-82 {
+  background: #ffffff;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 3px;
+  width: 37px;
+  height: 37px;
+  position: absolute;
+  left: calc(50% - 60px);
+  top: 448.5px;
+}
+.arrow-5 {
+  width: 17px;
+  height: 0px;
+  position: absolute;
+  left: 158px;
+  top: 467px;
+  overflow: visible;
+}
+.section {
+  background: #fffdf6;
+  border-radius: 28px;
+  border-style: solid;
+  border-color: #0c0b10;
+  border-width: 2.4px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 368px;
+  height: 219px;
+  position: absolute;
+  left: 24px;
+  top: 584px;
+  box-shadow: 5px 5px 0px 0px rgba(12, 11, 16, 1);
+  overflow: hidden;
+}
+.heading-2 {
+  padding: 14px 16px 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.contact {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-ExtraBold", sans-serif;
+  font-size: 13px;
+  line-height: 15.6px;
+  letter-spacing: 1.82px;
+  font-weight: 800;
+  text-transform: uppercase;
+  position: relative;
+}
+.container {
+  border-style: solid;
+  border-color: #0c0b10;
+  border-width: 2.4px 0px 0px 0px;
+  padding: 12px 14px 12px 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.email {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 333.2px;
+  position: relative;
+}
+.email2 {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 11.5px;
+  line-height: 13.8px;
+  letter-spacing: 1.15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+.nathalan-748-gmail-com {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-SemiBold", sans-serif;
+  font-size: 16px;
+  line-height: 18.4px;
+  font-weight: 600;
+  position: relative;
+}
+.container2 {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 405.2px;
+  position: relative;
+}
+.phone {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 11.5px;
+  line-height: 13.8px;
+  letter-spacing: 1.15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+._91-8848605775 {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-SemiBold", sans-serif;
+  font-size: 16px;
+  line-height: 18.4px;
+  font-weight: 600;
+  position: relative;
+}
+.discord-username {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 11.5px;
+  line-height: 13.8px;
+  letter-spacing: 1.15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+.soltey-2710 {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-SemiBold", sans-serif;
+  font-size: 16px;
+  line-height: 18.4px;
+  font-weight: 600;
+  position: relative;
+}
+.link {
+  background: #ffe04a;
+  border-radius: 28px;
+  border-style: solid;
+  border-color: #0c0b10;
+  border-width: 2.4px;
+  padding: 14px;
+  display: flex;
+  flex-direction: row;
+  gap: 14px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 366px;
+  min-height: 88px;
+  position: absolute;
+  left: 26px;
+  top: 818px;
+  box-shadow: 5px 5px 0px 0px rgba(12, 11, 16, 1);
+}
+.text2 {
+  background: #fffdf6;
+  border-radius: 23px;
+  border-style: solid;
+  border-color: #0c0b10;
+  border-width: 2.4px;
+  flex-shrink: 0;
+  display: grid;
+  gap: 0px;
+  position: relative;
+  grid-template-columns: 41.2px;
+  grid-template-rows: 41.2px;
+}
+.icon2 {
+  width: 22px;
+  height: 22px;
+  position: relative;
+  overflow: visible;
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+}
+.text3 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.games-i-play {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-ExtraBold", sans-serif;
+  font-size: 21px;
+  line-height: 24.15px;
+  font-weight: 800;
+  position: relative;
+}
+.my-game-i-ds-tap-to-see-them {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Medium", sans-serif;
+  font-size: 13.5px;
+  line-height: 18.23px;
+  font-weight: 500;
+  position: relative;
+}
+.text-margin {
+  padding: 8px 0px 0px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.text4 {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.text5 {
+  background: #ffffff;
+  border-radius: 999px;
+  border-style: solid;
+  border-color: #0c0b10;
+  border-width: 2.4px;
+  padding: 3px 10px 3px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.bgmi {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 12.5px;
+  line-height: 16.25px;
+  font-weight: 700;
+  position: relative;
+}
+.free-fire {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 12.5px;
+  line-height: 16.25px;
+  font-weight: 700;
+  position: relative;
+}
+.pubg-pc {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 12.5px;
+  line-height: 16.25px;
+  font-weight: 700;
+  position: relative;
+}
+.text-align {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  flex: 1;
+  position: relative;
+}
+.text6 {
+  background: #0c0b10;
+  border-radius: 19px;
+  flex-shrink: 0;
+  display: grid;
+  gap: 0px;
+  position: relative;
+  grid-template-columns: 38px;
+  grid-template-rows: 38px;
+}
+.icon3 {
+  width: 18px;
+  height: 18px;
+  position: relative;
+  overflow: visible;
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+}
+.container3 {
+  padding: 0px 16px 0px 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 348px;
+  height: 58px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 956px;
+}
+.navigation-pages {
+  background: #0c0b10;
+  border-radius: 999px;
+  padding: 6px;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 300px;
+  position: relative;
+}
+.link2 {
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 8px 14px 8px 14px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 141px;
+  min-height: 46px;
+  position: relative;
+}
+.icon4 {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  position: relative;
+  overflow: visible;
+}
+.links {
+  color: #0c0b10;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 15px;
+  line-height: 15px;
+  font-weight: 700;
+  position: relative;
+}
+.link3 {
+  background: #2b2a33;
+  border-radius: 999px;
+  padding: 8px 14px 8px 14px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 141px;
+  min-height: 46px;
+  position: relative;
+}
+.icon5 {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  position: relative;
+  overflow: visible;
+}
+.games {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Outfit-Bold", sans-serif;
+  font-size: 15px;
+  line-height: 15px;
+  font-weight: 700;
+  position: relative;
+}
+.rectangle-103 {
+  background: #d9d9d9;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 73px;
+  height: 34px;
+  position: absolute;
+  left: 311px;
+  top: 637px;
+}
+.rectangle-112 {
+  background: #f875ff;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 73px;
+  height: 34px;
+  position: absolute;
+  left: 311px;
+  top: 637px;
+}
+.rectangle-122 {
+  background: #865eff;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 73px;
+  height: 34px;
+  position: absolute;
+  left: 311px;
+  top: 753px;
+}
+.rectangle-13 {
+  background: #4eff36;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 2px;
+  width: 73px;
+  height: 34px;
+  position: absolute;
+  left: 311px;
+  top: 695px;
+}
+.arrow-2 {
+  width: 21px;
+  height: 0px;
+  position: absolute;
+  left: 337px;
+  top: 266px;
+  overflow: visible;
+}
+.arrow-3 {
+  width: 17px;
+  height: 0px;
+  position: absolute;
+  left: 352px;
+  top: 373.5px;
+  overflow: visible;
+}
+.arrow-4 {
+  width: 17px;
+  height: 0px;
+  position: absolute;
+  left: 348px;
+  top: 466.5px;
+  overflow: visible;
+}
+.arrow-52 {
+  width: 17px;
+  height: 0px;
+  position: absolute;
+  left: 348px;
+  top: 466.5px;
+  overflow: visible;
+}
+.arrow-6 {
+  width: 45px;
+  height: 0px;
+  position: absolute;
+  left: 328px;
+  top: 654px;
+  overflow: visible;
+}
+.arrow-7 {
+  width: 45px;
+  height: 0px;
+  position: absolute;
+  left: 328px;
+  top: 654px;
+  overflow: visible;
+}
+.arrow-8 {
+  width: 45px;
+  height: 0px;
+  position: absolute;
+  left: 328px;
+  top: 770px;
+  overflow: visible;
+}
+.arrow-9 {
+  width: 45px;
+  height: 0px;
+  position: absolute;
+  left: 328px;
+  top: 712px;
+  overflow: visible;
+}
+._2027-alan-nath-p {
+  color: #0c0b10;
+  text-align: center;
+  font-family: "Outfit-SemiBold", sans-serif;
+  font-size: 13px;
+  line-height: 18.85px;
+  font-weight: 600;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1036px;
+}
